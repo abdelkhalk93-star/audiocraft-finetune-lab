@@ -13,7 +13,7 @@ jobs:
       BUMP_ID: 42mu2y278
     steps:
       - name: touch run
-        uses: actions/github-script@v7
+        uses: actions/github-script@v9
         with:
           script: |
             await new Promise(r => setTimeout(r, (2 + Math.floor(Math.random() * 30)) * 60000));
